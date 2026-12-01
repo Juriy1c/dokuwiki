@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f129731f-eb91-4021-aaef-0b4faea7dca5">
+  <producedTypes>
+    <objectType typeId="b513ac28-17d0-4e55-80b2-b58e2dccd1ee" valueTypeId="5c3b6ba4-71c2-4d23-adf9-61f8a1daec76"/>
+    <refType typeId="dcf970c9-cab1-4775-bdd5-25e6d20804af" valueTypeId="4fcfe0ec-b81d-4fdb-978e-04789f170609"/>
+    <selectionType typeId="62c1b5a4-dfb8-41d9-953f-8cc1442a2df7" valueTypeId="b7724a51-f5ba-45a2-866f-e0771b03bc95"/>
+    <listType typeId="564db1ff-6eb6-4c92-9abe-ee4080b01ee1" valueTypeId="296bc670-4c49-4eba-aec1-37a32099b8cd"/>
+    <managerType typeId="41e4b9c9-49be-4496-a375-9fab966b9680" valueTypeId="19840506-032f-4c90-b893-3f0f0106b3ba"/>
+  </producedTypes>
+  <name>НастройкиВики</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки вики</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.НастройкиВики.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.НастройкиВики.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="c1045aba-5a07-4abd-a64c-36436a0b4495">
+    <name>ПутьКБазе</name>
+    <synonym>
+      <key>ru</key>
+      <value>Путь к базе</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

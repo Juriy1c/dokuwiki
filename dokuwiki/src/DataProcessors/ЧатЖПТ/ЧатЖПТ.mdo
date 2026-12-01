@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c08515fe-73cb-4db9-a320-04142476e759">
+  <producedTypes>
+    <objectType typeId="d10999cf-3204-4433-b8ee-a895aba30707" valueTypeId="97b0dd00-3ebd-4038-b5d6-0785c77a8df0"/>
+    <managerType typeId="cdf4e9ca-3866-4070-a34b-3f18f11bafb8" valueTypeId="6a2deda8-17c4-4fc0-8392-60560c5c7d99"/>
+  </producedTypes>
+  <name>ЧатЖПТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чат ЖПТ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <attributes uuid="c689851c-93e0-448d-98c8-3f35628bd743">
+    <name>ТокенПроекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Токен проекта</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="85b1c287-3739-42e4-bd06-d326b27717a6">
+    <name>МаксТокенов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макс токенов</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+</mdclass:DataProcessor>

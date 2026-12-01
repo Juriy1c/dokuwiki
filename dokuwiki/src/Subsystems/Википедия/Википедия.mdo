@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bff8cb96-35ed-4ba3-b9f8-0d7f65de1036">
+  <name>Википедия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Википедия</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.НастройкиВики</content>
+  <content>Catalog.Статьи</content>
+  <content>Catalog.ТекстыСтатей</content>
+  <content>Catalog.ПромтыДляЧатаГПТ</content>
+  <content>DataProcessor.ОбработчикСтатей</content>
+  <content>Constant.ТокенОпенАИ</content>
+</mdclass:Subsystem>

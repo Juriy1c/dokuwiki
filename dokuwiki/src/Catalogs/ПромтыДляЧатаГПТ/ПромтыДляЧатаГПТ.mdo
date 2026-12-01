@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="85644568-400e-402b-b702-ce3c7d666c1e">
+  <producedTypes>
+    <objectType typeId="81423656-4627-4b21-a5a9-a39040aecfd6" valueTypeId="31f96033-4c93-471b-a085-378cba786493"/>
+    <refType typeId="133344cb-6cc9-4d3a-8507-0a9508f4497a" valueTypeId="0e428ced-176d-4a83-bf01-dade140a2d2e"/>
+    <selectionType typeId="834cd30b-aed5-4af6-9bd6-5848d2ce7429" valueTypeId="159c9ca0-9d57-4503-81ed-96948313f75e"/>
+    <listType typeId="5a1a7f5c-42a3-4ed3-96c3-5f6b1977a715" valueTypeId="79c9726f-44e9-450d-ac8e-3102f06794aa"/>
+    <managerType typeId="6d59ecd2-80a4-4805-819c-ef10ca428911" valueTypeId="3f2f1a4b-856d-4c3f-875c-9313bd53c606"/>
+  </producedTypes>
+  <name>ПромтыДляЧатаГПТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Промты для чата ГПТ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ПромтыДляЧатаГПТ.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ПромтыДляЧатаГПТ.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="cc3fd844-cc02-43a4-9c6c-dae2dfad325e">
+      <name>РедакторСтатей</name>
+      <description>Редактор статей</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="007a4c8e-fcbc-48f7-9c9f-d4db8878985d">
+    <name>СистемныйПромт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Системный промт</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

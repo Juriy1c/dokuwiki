@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="026795f9-dc08-4b67-b5c7-d90718315dc4">
+  <producedTypes>
+    <objectType typeId="b701c690-a79c-4b2f-9b7d-71f3c02b29a6" valueTypeId="4d014446-725a-48ff-9a9b-2bba21c7b2e2"/>
+    <refType typeId="8c5848dc-e63f-46d2-8be9-ee609883e5f6" valueTypeId="441a5f67-6db3-4b7a-84a7-20031bc1cb4d"/>
+    <selectionType typeId="cde83c99-3635-425c-aafb-b9c981abde64" valueTypeId="819cf163-1eb8-4037-aa7b-0767c591d572"/>
+    <listType typeId="092584b7-42a9-4069-9564-9810fdc12350" valueTypeId="59785d01-0e50-4652-87bf-0a3423170e66"/>
+    <managerType typeId="6abb38a0-8b15-491a-a80e-54401b071681" valueTypeId="773fdf33-57e9-4c71-a29b-cd9cebe306ba"/>
+  </producedTypes>
+  <name>Статьи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статьи</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Статьи.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Статьи.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Статьи.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="47f05a5b-4e7d-404f-8ff7-b5f90651a55a">
+    <name>Настройка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройка</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.НастройкиВики</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="569105d6-b875-4e41-945c-ac16cdb67e9c">
+    <name>Страница</name>
+    <synonym>
+      <key>ru</key>
+      <value>Страница</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>125</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="e520150c-0c94-4f68-b5c2-30ed7d6da39f">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

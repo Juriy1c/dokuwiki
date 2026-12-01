@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="581f12ba-57ef-47e0-bae2-ec7699b4a83d">
+  <producedTypes>
+    <objectType typeId="fa85abc2-595a-4bc1-aea7-ee5e1ab639a3" valueTypeId="930ab132-d54f-4037-a231-bb8617e8a3ca"/>
+    <managerType typeId="912b3d63-e814-45fe-95a5-e48b44d78fcc" valueTypeId="436f59a1-0ec0-463f-b3d3-19fd4551914d"/>
+  </producedTypes>
+  <name>ОбработчикСтатей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработчик статей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ОбработчикСтатей.Form.Форма</defaultForm>
+  <attributes uuid="f6af97e7-c38c-4dc6-8840-5836b7aac8ea">
+    <name>Настройки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.НастройкиВики</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="653e4418-89ec-4b38-8e55-a70b3683f0a9">
+    <producedTypes>
+      <objectType typeId="1f6f85a9-bffb-4979-9382-a54cc51806d8" valueTypeId="fadc9034-40c6-4e15-89b0-40c7c1341999"/>
+      <rowType typeId="50e8752e-794a-4057-9dcb-aefaf8678dde" valueTypeId="e179a5c3-89da-4f7d-99c7-24d9d92301e9"/>
+    </producedTypes>
+    <name>ТаблицаВыдачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Таблица выдачи</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="b36e3068-1029-4900-ad12-fb0289007313">
+      <name>Юрл</name>
+      <synonym>
+        <key>ru</key>
+        <value>Юрл</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>200</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="a3fd3478-ca74-4f51-b61a-496d55428871">
+      <name>Наименование</name>
+      <synonym>
+        <key>ru</key>
+        <value>Наименование</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="ad255010-9142-4164-821e-81aef11bea2f">
+      <name>ТекстСтатьи</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текст статьи</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+  </tabularSections>
+  <forms uuid="6fe3c1ca-d2bc-438b-a976-68c0f49bd5ca">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

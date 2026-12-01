@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9f6ece1a-0ff0-4843-a0b7-c3d00820483b">
+  <name>ОбщегоНазначенияНТТР</name>
+  <synonym>
+    <key>ru</key>
+    <value>Общего назначения НТТР</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

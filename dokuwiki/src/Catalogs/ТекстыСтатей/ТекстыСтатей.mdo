@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="26d673ad-6cf3-4999-adec-65a40e847e6b">
+  <producedTypes>
+    <objectType typeId="1a758294-ed67-423c-8ca4-aa8f7881ca19" valueTypeId="09b04bc1-6feb-41f2-b028-757b0815926f"/>
+    <refType typeId="fa0ddf7f-8a8f-40c7-8b68-74783d8f2c98" valueTypeId="140b6947-ff8c-4ebe-9266-287d708b497d"/>
+    <selectionType typeId="b72944ec-b9e3-4d53-b5a4-f7d98646a0e1" valueTypeId="fe31d3d8-fc01-4f22-bd6a-9e0f4b4adddc"/>
+    <listType typeId="0ab90e96-2e25-40e2-8e90-b95f0960720e" valueTypeId="f3b1d6ee-08ac-4a8d-9728-81be8059f491"/>
+    <managerType typeId="851047ca-162a-4678-8789-13d7c7fdf53c" valueTypeId="0f2cafa6-7c4a-435a-a4d1-1a6e4fd219e0"/>
+  </producedTypes>
+  <name>ТекстыСтатей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тексты статей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ТекстыСтатей.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ТекстыСтатей.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ТекстыСтатей.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="38dfc3dd-af68-4eff-b44b-e57eb1316cee">
+    <name>ОригиналУрл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оригинал урл</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b0bc8316-c7be-4647-a6d5-93c3b7ad8997">
+    <name>ОригиналНазвание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оригинал название</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ee05feba-2a45-47c3-9987-097739780a93">
+    <name>ТекстСтатьи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст статьи</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6d424afe-0cac-4bb4-b74b-122d395b467a">
+    <name>МояСсылка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Моя ссылка</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="51dec215-edb3-4dd0-b13d-b7314f58008d">
+    <name>Пустой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пустой</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="42fbc425-731f-4655-bd22-ef99c4c41f24">
+    <name>Обработан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обработан</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="cae980a1-0c65-42b8-a34d-2c63a1e6ea8d">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>
