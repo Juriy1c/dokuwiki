@@ -13,4 +13,9 @@
   <content>Catalog.ПромтыДляЧатаГПТ</content>
   <content>DataProcessor.ОбработчикСтатей</content>
   <content>Constant.ТокенОпенАИ</content>
+  <content>Enum.СтатусыСтатей</content>
+  <content>Enum.ИсточникиСтатей</content>
+  <content>Enum.РолиСообщенийИИ</content>
+  <content>Catalog.НастройкиИИ</content>
+  <content>Document.ЛогЗапросаИИ</content>
 </mdclass:Subsystem>

@@ -36,11 +36,17 @@
   </languages>
   <subsystems>Subsystem.Википедия</subsystems>
   <commonModules>CommonModule.ОбщегоНазначенияНТТР</commonModules>
+  <commonModules>CommonModule.РаботаСВикиСервер</commonModules>
   <constants>Constant.ТокенОпенАИ</constants>
   <catalogs>Catalog.НастройкиВики</catalogs>
   <catalogs>Catalog.Статьи</catalogs>
   <catalogs>Catalog.ТекстыСтатей</catalogs>
   <catalogs>Catalog.ПромтыДляЧатаГПТ</catalogs>
+  <catalogs>Catalog.НастройкиИИ</catalogs>
+  <documents>Document.ЛогЗапросаИИ</documents>
+  <enums>Enum.СтатусыСтатей</enums>
+  <enums>Enum.ИсточникиСтатей</enums>
+  <enums>Enum.РолиСообщенийИИ</enums>
   <dataProcessors>DataProcessor.ОбработчикСтатей</dataProcessors>
   <dataProcessors>DataProcessor.ЧатЖПТ</dataProcessors>
 </mdclass:Configuration>

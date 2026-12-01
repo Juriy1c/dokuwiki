@@ -22,7 +22,7 @@
   <levelCount>2</levelCount>
   <foldersOnTop>true</foldersOnTop>
   <codeLength>9</codeLength>
-  <descriptionLength>25</descriptionLength>
+  <descriptionLength>100</descriptionLength>
   <codeType>String</codeType>
   <codeAllowedLength>Variable</codeAllowedLength>
   <checkUnique>true</checkUnique>
@@ -34,6 +34,27 @@
       <description>Редактор статей</description>
       <code xsi:type="core:StringValue">
         <value>000000001</value>
+      </code>
+    </items>
+    <items id="ddb88326-671c-4c7b-a076-d56f700e38a1">
+      <name>Наименователь</name>
+      <description>Наименователь</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+    <items id="8d046a61-38c6-4332-9196-a7e94f868615">
+      <name>РасширениеЗаметкиСтандарта</name>
+      <description>Расширение заметки стандарта</description>
+      <code xsi:type="core:StringValue">
+        <value>000000003</value>
+      </code>
+    </items>
+    <items id="4911ffc7-cb4b-407c-bd11-b761d22c7a90">
+      <name>ГенераторТем</name>
+      <description>Генератор тем</description>
+      <code xsi:type="core:StringValue">
+        <value>000000004</value>
       </code>
     </items>
   </predefined>
@@ -55,6 +76,71 @@
     <fillValue xsi:type="core:StringValue">
       <value></value>
     </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9fe72636-911b-4e91-abd8-505ab9e7ce81">
+    <name>ПромтПользователя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Промт пользователя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="50e1e0b2-5b81-4808-9bb1-9f5528f725d3">
+    <name>НастройкаИИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройка ИИ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.НастройкиИИ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9c4cf8bf-ce47-42fa-81bc-56f72ed8f24f">
+    <name>ФорматОтветаJSON</name>
+    <synonym>
+      <key>ru</key>
+      <value>Формат ответа JSON</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4f554a18-8618-4732-a819-2bd3e4259b6d">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>

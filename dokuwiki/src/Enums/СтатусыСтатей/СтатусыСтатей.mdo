@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="47b072d3-4a42-47f3-8b28-737f6d8835d9">
+  <producedTypes>
+    <refType typeId="2ca68345-5601-4f32-9757-0d4ee389f205" valueTypeId="ed404f6e-defe-429f-9c14-1213e3285be9"/>
+    <listType typeId="cc64deee-5ef6-4157-b79d-436009e9255f" valueTypeId="c69dea14-f80a-48f4-9ed2-f240c86b9fe4"/>
+    <managerType typeId="b14b1182-5693-4c67-869c-60af245c7e16" valueTypeId="51fb0a3c-aaf3-4e8d-929a-7859356ddae7"/>
+  </producedTypes>
+  <name>СтатусыСтатей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы статей</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="7a6546e8-6ade-4eb1-8282-5d1dbdbdafc7">
+    <name>Идея</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идея</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ffd73fd6-e3c8-445a-a376-165d805e7298">
+    <name>ВРаботе</name>
+    <synonym>
+      <key>ru</key>
+      <value>В работе</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="053bd0de-a233-4b65-8154-7847ab58147d">
+    <name>НаПроверке</name>
+    <synonym>
+      <key>ru</key>
+      <value>На проверке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a751f1cd-e49e-4c73-b350-d12f3e356c15">
+    <name>ГотоваКВыгрузке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Готова к выгрузке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8d90d7d1-3701-4441-8c69-5f70c4ae25a9">
+    <name>Выгружена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгружена</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a3e383d5-3243-44ed-9986-1c601f7e60ce">
+    <name>Ошибка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1b98b9d7-e508-42b8-8b62-b9120d356b7c">
+    <name>Отклонена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отклонена</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

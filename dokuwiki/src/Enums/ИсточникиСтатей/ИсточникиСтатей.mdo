@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ea32aaaf-0d17-41cf-bd8d-164dbfd51093">
+  <producedTypes>
+    <refType typeId="ecd99644-0ca9-49f3-abe9-ae72bcad66d8" valueTypeId="85ac0de1-be3e-48cf-b15b-09ac1c54536e"/>
+    <listType typeId="51865722-5ac6-4c1e-bd89-2d05f14f399a" valueTypeId="d909bd31-de59-4668-aba5-6a7326956674"/>
+    <managerType typeId="4c8ddc74-d2cc-49a8-97b7-6e544faad19c" valueTypeId="3a61c73a-ba77-4b20-bbee-bcbcc05e76ca"/>
+  </producedTypes>
+  <name>ИсточникиСтатей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Источники статей</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="37ae843d-310b-435d-a6d1-9fcd6ac1a712">
+    <name>Телеграм</name>
+    <synonym>
+      <key>ru</key>
+      <value>Телеграм</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b5c0d4b4-6f7f-4c95-9e63-5900f784b05f">
+    <name>СписокТем</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список тем</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7c7c25d5-a0d0-426d-aebf-5f660844248e">
+    <name>ГенерацияИИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Генерация ИИ</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7683e83b-3b4b-401e-8f44-c05701780a30">
+    <name>ИмпортJSON</name>
+    <synonym>
+      <key>ru</key>
+      <value>Импорт JSON</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ea03e804-3259-421b-8400-d2655463b04a">
+    <name>ИмпортФайлов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Импорт файлов</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
