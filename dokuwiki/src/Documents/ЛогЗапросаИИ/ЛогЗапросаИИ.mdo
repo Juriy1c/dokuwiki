@@ -33,7 +33,7 @@
       <value>Статья</value>
     </synonym>
     <type>
-      <types>CatalogRef.Статьи</types>
+      <types>CatalogRef.ТекстыСтатей</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
