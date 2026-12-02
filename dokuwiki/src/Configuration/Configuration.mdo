@@ -37,6 +37,7 @@
   <subsystems>Subsystem.Википедия</subsystems>
   <commonModules>CommonModule.ОбщегоНазначенияНТТР</commonModules>
   <commonModules>CommonModule.РаботаСВикиСервер</commonModules>
+  <commonModules>CommonModule.РедактированиеДокуВики</commonModules>
   <constants>Constant.ТокенОпенАИ</constants>
   <catalogs>Catalog.НастройкиВики</catalogs>
   <catalogs>Catalog.Статьи</catalogs>

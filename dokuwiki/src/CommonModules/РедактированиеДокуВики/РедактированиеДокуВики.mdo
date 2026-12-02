@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8a8d49ab-b2b7-44af-ab4e-c8603aaf000e">
+  <name>РедактированиеДокуВики</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редактирование DokuWiki</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>
