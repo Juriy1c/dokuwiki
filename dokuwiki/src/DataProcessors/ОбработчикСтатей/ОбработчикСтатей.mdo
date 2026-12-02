@@ -23,6 +23,21 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </attributes>
+  <attributes uuid="699f5cff-f1b8-4dc8-bb4d-3e647dbd7fde">
+    <name>ПутьФайлаJSON</name>
+    <synonym>
+      <key>ru</key>
+      <value>Путь файла JSON</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
   <tabularSections uuid="653e4418-89ec-4b38-8e55-a70b3683f0a9">
     <producedTypes>
       <objectType typeId="1f6f85a9-bffb-4979-9382-a54cc51806d8" valueTypeId="fadc9034-40c6-4e15-89b0-40c7c1341999"/>
